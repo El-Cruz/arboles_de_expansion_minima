@@ -7,12 +7,17 @@ import java.util.Random;
 public class Grafo {
     private List<Nodo> nodos;
     private List<Arista> aristas;
-    private final int MAX_NODOS = 10;
+    private final int MAX_NODOS = 5;
 
     public Grafo() {
         nodos = new ArrayList<>();
         aristas = new ArrayList<>();
         generarGrafoAleatorio();
+    }
+
+    public Grafo(List<Nodo> nodos, List<Arista> aristas) {
+        this.nodos = nodos;
+        this.aristas = aristas;
     }
 
     private void generarGrafoAleatorio(){
